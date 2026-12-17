@@ -1,5 +1,6 @@
-# 電磁學 Ch.3 習題詳解
+# 電磁學習題詳解
 
-Static Electric Fields，3-2 ~ 3-10，P.3-1 ~ P.3-39 的題目與逐步詳解。
+- 考古題 2025、考古題 B（依手寫解答重建）
+- 課本 Static Electric Fields 3-2 ~ 3-10，P.3-1 ~ P.3-39
 
 網站：https://eliliao0515.github.io/em-ch3-problems/
